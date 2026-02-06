@@ -1,6 +1,7 @@
 import os
 import sys
 
+from whimbox.close import close_game_process
 from whimbox.common.logger import logger
 from whimbox.common.path_lib import SCRIPT_PATH
 
@@ -68,7 +69,12 @@ def run_one_dragon():
     task = AllInOneTask()
     task_result = task.task_run()
     logger.info(f"一条龙任务完成: {task_result.message}")
-    logger.info("任务结束，程序退出")
+
+    # 一条龙任务结束后，关闭游戏
+    logger.info("一条龙任务结束，开始关闭游戏...")
+    close_game_process()
+
+    logger.info("程序退出")
 
 def main():
     if len(sys.argv) > 1:

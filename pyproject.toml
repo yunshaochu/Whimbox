@@ -7,7 +7,7 @@ name = "whimbox"
 version = "1.6.8"
 description = "奇想盒-AI游戏助手"
 readme = "README.md"
-requires-python = "==3.12.8"
+requires-python = ">=3.12"
 license-files = ["LICENSE"]
 authors = [
     {name = "nikkigallery"}
