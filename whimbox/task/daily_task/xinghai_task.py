@@ -214,7 +214,7 @@ class XinghaiTask(TaskTemplate):
         }
         self.done_task_names = [] 
         for task in self.unfinished_tasks:
-            if self.current_score >= 500 or self.need_stop():
+            if self.need_stop():
                 break
             task_name = task['task_name']
             if task_name in task_dict:
