@@ -189,6 +189,9 @@ class ZhaoxiTask(TaskTemplate):
         for task in self.unfinished_tasks:
             if self.need_stop():
                 break
+            if self.current_score >= 500:
+                self.log_to_gui("朝夕心愿已达到500分，停止执行任务")
+                break
             task_name = task['task_name']
             if task_name in task_dict:
                 task_obj = task_dict[task_name]
