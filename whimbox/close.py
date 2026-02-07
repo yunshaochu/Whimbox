@@ -60,4 +60,5 @@ def close_game_process(window_title="无限暖暖"):
 
 
 # 运行函数
-close_game_process()
+if __name__ == "__main__":
+    close_game_process()

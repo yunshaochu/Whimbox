@@ -1,7 +1,6 @@
 import os
 import sys
 
-from whimbox.close import close_game_process
 from whimbox.common.logger import logger
 from whimbox.common.path_lib import SCRIPT_PATH
 
@@ -72,6 +71,7 @@ def run_one_dragon():
 
     # 一条龙任务结束后，关闭游戏
     logger.info("一条龙任务结束，开始关闭游戏...")
+    from whimbox.close import close_game_process
     close_game_process()
 
     logger.info("程序退出")
