@@ -26,7 +26,7 @@ class FakeZhaoxiTask(ZhaoxiTask):
         from whimbox.task.navigation_task.auto_path_task import AutoPathTask
         
         self.log_to_gui(f"【测试模式】开始执行打怪任务")
-        task = AutoPathTask(path_name="巨森码头无限刷怪")
+        task = AutoPathTask(path_name="巨森码头-战斗任务")
         result = task.task_run()
         
         if result.status == "success":
@@ -49,7 +49,7 @@ if __name__ == "__main__":
     print("- 游戏已打开")
     print("- 角色在大世界")
     print("- 分辨率16:9")
-    print("- scripts/巨森码头无限刷怪.json 存在")
+    print("- scripts/巨森码头-战斗任务.json 存在")
     print("- 有足够的噗灵/能量（如果需要）")
     print("=" * 60)
     

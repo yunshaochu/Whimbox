@@ -182,7 +182,7 @@ class ZhaoxiTask(TaskTemplate):
             DAILY_TASK_UPGRADE_BLESSED: BlessLevelUpTask(),
             DAILY_TASK_JIHUA: daily_task.JihuaTask(),
             DAILY_TASK_MONSTER: daily_task.MonsterTask(),
-            DAILY_TASK_FIGHT: AutoPathTask(path_name="巨森码头无限刷怪"),
+            DAILY_TASK_FIGHT: AutoPathTask(path_name="巨森码头-战斗任务"),
             DAILY_TASK_TAKE_PHOTO: DailyPhotoTask(),
         }
         self.done_task_names = []
