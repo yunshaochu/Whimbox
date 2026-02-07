@@ -57,7 +57,7 @@ zxxy_task_info_list = [
     {
         "key_words": ["小游戏"],
         "score": 200,
-        "priority": 0,
+        "priority": -1,
         "task_name": DAILY_TASK_MINIGAME
     },
     {
@@ -81,7 +81,7 @@ zxxy_task_info_list = [
     {
         "key_words": ["魔气怪"],
         "score": 100,
-        "priority": 0,
+        "priority": -2,
         "task_name": DAILY_TASK_FIGHT
     },
     {
@@ -182,6 +182,7 @@ class ZhaoxiTask(TaskTemplate):
             DAILY_TASK_UPGRADE_BLESSED: BlessLevelUpTask(),
             DAILY_TASK_JIHUA: daily_task.JihuaTask(),
             DAILY_TASK_MONSTER: daily_task.MonsterTask(),
+            DAILY_TASK_FIGHT: AutoPathTask(path_name="巨森码头无限刷怪"),
             DAILY_TASK_TAKE_PHOTO: DailyPhotoTask(),
         }
         self.done_task_names = []
