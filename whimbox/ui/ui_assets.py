@@ -239,3 +239,12 @@ ButtonItemPlaceableItem = Button(print_log=LOG_WHEN_TRUE, anchor=ANCHOR_RIGHT_CE
 AreaItemFirstItem = Area(anchor=ANCHOR_TOP_RIGHT)
 IconItemCantPlace = ImgIcon(print_log=LOG_WHEN_TRUE, threshold=0.90, hsv_limit=([0,0,210], [179,130,255]), anchor=ANCHOR_TOP_CENTER)
 ButtonItemLanternConfirm = Button(print_log=LOG_WHEN_TRUE, anchor=ANCHOR_CENTER)
+
+# 祝福闪光升级相关
+ButtonChooseBless = Button(print_log=LOG_WHEN_TRUE, anchor=ANCHOR_CENTER, gray_limit=(50, 255), threshold=0.85)
+ButtonBlessLevelUp1 = Button(print_log=LOG_WHEN_TRUE, anchor=ANCHOR_CENTER)
+ButtonBlessLevelUp2 = Button(print_log=LOG_WHEN_TRUE, anchor=ANCHOR_CENTER)
+ButtonChooseLevelUpMaterial = Button(print_log=LOG_WHEN_TRUE, anchor=ANCHOR_CENTER)
+ButtonShiningParticle = Button(print_log=LOG_WHEN_TRUE, anchor=ANCHOR_CENTER)
+ButtonAddLevelUpMaterial = Button(print_log=LOG_WHEN_TRUE, anchor=ANCHOR_CENTER)
+ButtonConfirmMaterial = Button(print_log=LOG_WHEN_TRUE, anchor=ANCHOR_CENTER)

@@ -1000,5 +1000,26 @@
   },
   "w14000000_v2_mask_0125x": {
     "rel_path": "imgs\\Maps\\w14000000_v2_mask_0125x.png"
+  },
+  "ButtonChooseBless": {
+    "rel_path": "imgs\\Windows\\UI\\blessLevelUp\\chooseBless.png"
+  },
+  "ButtonBlessLevelUp1": {
+    "rel_path": "imgs\\Windows\\UI\\blessLevelUp\\blessLevelUp1.png"
+  },
+  "ButtonBlessLevelUp2": {
+    "rel_path": "imgs\\Windows\\UI\\blessLevelUp\\blessLevelUp2.png"
+  },
+  "ButtonChooseLevelUpMaterial": {
+    "rel_path": "imgs\\Windows\\UI\\blessLevelUp\\chooseLevelUpMaterial.png"
+  },
+  "ButtonShiningParticle": {
+    "rel_path": "imgs\\Windows\\UI\\blessLevelUp\\shiningParticle.png"
+  },
+  "ButtonAddLevelUpMaterial": {
+    "rel_path": "imgs\\Windows\\UI\\blessLevelUp\\addLevelUpMaterial.png"
+  },
+  "ButtonConfirmMaterial": {
+    "rel_path": "imgs\\Windows\\UI\\blessLevelUp\\confirmMaterial.png"
   }
 }
