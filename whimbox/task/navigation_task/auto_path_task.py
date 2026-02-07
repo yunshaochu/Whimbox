@@ -281,9 +281,15 @@ class AutoPathTask(TaskTemplate):
                 elif self.target_point.action == ACTION_MINIGAME:
                     macro_name = self.target_point.action_params
                     if macro_name is not None:
-                        from whimbox.task.minigame_task.minigame_task import MinigameTask
-                        minigame_task = MinigameTask(macro_name)
-                        task_result = minigame_task.task_run()
+                        # 推球小游戏使用专门的 PushBallTask
+                        if "推球" in macro_name:
+                            from whimbox.task.minigame_task.push_ball_task import PushBallTask
+                            push_ball_task = PushBallTask()
+                            task_result = push_ball_task.task_run()
+                        else:
+                            from whimbox.task.minigame_task.minigame_task import MinigameTask
+                            minigame_task = MinigameTask(macro_name)
+                            task_result = minigame_task.task_run()
                 elif self.target_point.action == ACTION_MACRO:
                     if not self.path_info.test_mode:
                         macro_name = self.target_point.action_params

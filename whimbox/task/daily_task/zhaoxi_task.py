@@ -12,6 +12,8 @@ from whimbox.task.daily_task.cvar import *
 from whimbox.common.logger import logger
 from whimbox.task.navigation_task.auto_path_task import AutoPathTask
 from whimbox.task.photo_task.daily_photo_task import DailyPhotoTask
+from whimbox.task.minigame_task.push_ball_task import PushBallTask
+from whimbox.task.daily_task.bless_level_up_task import BlessLevelUpTask
 from whimbox.task import daily_task
 
 
@@ -175,8 +177,9 @@ class ZhaoxiTask(TaskTemplate):
             DAILY_TASK_COST_ENERGY: daily_task.CheckEnergyTask(need_cost_energy=self.need_cost_energy),
             DAILY_TASK_PICKUP: AutoPathTask(path_name="朝夕心愿_采集", excepted_num=5),
             DAILY_TASK_CATCH_INSECT: AutoPathTask(path_name="朝夕心愿_捕虫", excepted_num=3),
-            # DAILY_TASK_MINIGAME: AutoPathTask(path_name="朝夕心愿_小游戏"),
+            DAILY_TASK_MINIGAME: AutoPathTask(path_name="朝夕心愿_小游戏_推球"),
             DAILY_TASK_GET_BLESS: daily_task.BlessTask(),
+            DAILY_TASK_UPGRADE_BLESSED: BlessLevelUpTask(),
             DAILY_TASK_JIHUA: daily_task.JihuaTask(),
             DAILY_TASK_MONSTER: daily_task.MonsterTask(),
             DAILY_TASK_TAKE_PHOTO: DailyPhotoTask(),
